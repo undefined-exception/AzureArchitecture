@@ -1,0 +1,6 @@
+subscription_id           = "8b6001cd-a329-4999-8dbb-3b3261bb100a"
+resource_group_name      = "learn-63e1ed32-6985-4425-81a2-4935146bafb8"
+location                 = "East US 2"
+prefix                   = "ssandrlernproj"
+sql_admin_username       = "sqladmin"
+sql_admin_password       = "your-strong-password!$A"
